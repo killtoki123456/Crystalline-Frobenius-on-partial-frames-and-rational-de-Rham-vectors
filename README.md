@@ -1,5 +1,7 @@
 # Crystalline Frobenius on partial frames and rational de Rham vectors
 
+**English** · [简体中文](./README.zh-CN.md)
+
 **Peihan Wu** · Research preprint · [Read the paper (PDF, 13 pages)](./Crystalline%20Frobenius%20on%20partial%20frames%20and%20rational%20de%20Rham%20vectors.pdf) · [LaTeX source](./main.tex)
 
 How much of a crystalline Frobenius matrix can we recover from a few of its columns?
@@ -40,16 +42,6 @@ For abelian varieties, [Baker's Theorem 13.2(a),(c)](https://hexagonmath.org/pdf
 
 OpenAI Codex (GPT-6) assisted with mathematical exploration, proof development, literature searches, drafting, and review. Separate runs of the same model attempted to refute and reconstruct the arguments. The manuscript has not undergone independent peer review or formal verification. No claim of a first proof is made.
 
-## Building the paper
-
-Run the following command three times from the repository root to resolve cross-references. The bibliography is included in `main.tex`.
-
-```sh
-pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
-```
-
-This produces `main.pdf`. The PDF in this repository is named after the paper.
-
 ## Statement L
 
 My name appears on this paper solely to meet the requirements of the publishing platform. I claim no personal academic credit or priority.
@@ -68,3 +60,4 @@ I support the free dissemination and sharing of mathematical knowledge. I have n
 本人支持数学知识的自由传播与共享，无意将本文投稿至学术期刊。
 
 </details>
+
