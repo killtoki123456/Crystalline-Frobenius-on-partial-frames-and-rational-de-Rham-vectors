@@ -2,7 +2,7 @@
 
 **简体中文** · [English](./README.md)
 
-**Peihan Wu** · 数学预印本 · [阅读英文论文（PDF，13 页）](./Crystalline%20Frobenius%20on%20partial%20frames%20and%20rational%20de%20Rham%20vectors.pdf) · [LaTeX 源码](./main.tex)
+**Peihan Wu** · 数学预印本 · [阅读英文论文（PDF，13 页）](./Crystalline%20Frobenius%20on%20partial%20frames%20and%20rational%20de%20Rham%20vectors.pdf)
 
 只知道晶体 Frobenius 矩阵的前几列，能恢复多少信息？
 
@@ -16,11 +16,11 @@
 
 固定嵌入 $\overline{\mathbb{Q}}\hookrightarrow\overline{\mathbb{Q}}_p$。在 $H^1_{\mathrm{dR}}(A/\mathbb{Q})\otimes_{\mathbb{Q}}\overline{\mathbb{Q}}$ 中，任选 $m$ 个线性无关的向量 $u_1,\ldots,u_m$，其中 $1\leq m\leq 2g$。这样一组有序向量称为一个标架。由定理 1.1，
 
-$$
-\operatorname{trdeg}_{\overline{\mathbb{Q}}}
+```math
+\mathrm{trdeg}_{\overline{\mathbb{Q}}}
 \overline{\mathbb{Q}}(F_pu_1,\ldots,F_pu_m)
-=\min\left\{2g^2,\;2gm-\binom{m}{2}\right\}.
-$$
+=\min\left\{2g^2,\,2gm-\binom{m}{2}\right\}.
+```
 
 左边的域由各个 $F_pu_i$ 在一组有理基下的全部坐标生成。公式对**每一个这样的标架**都成立，即使交替形式限制到这些向量张成的子空间后发生退化。选定素数 $p$ 之后，仍可自由选择标架。
 
@@ -51,4 +51,5 @@ OpenAI Codex（GPT-6）参与了数学探索、证明推导、文献检索、写
 问题的提出、证明的生成、理解与完善均可如实记录。本人尊重人与人之间自发的认可，但不认同制度性的学术功劳分配。
 
 本人支持数学知识的自由传播与共享，无意将本文投稿至学术期刊。
+
 
