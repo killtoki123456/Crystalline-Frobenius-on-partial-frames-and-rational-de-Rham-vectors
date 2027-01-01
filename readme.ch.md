@@ -44,16 +44,6 @@ $$
 
 OpenAI Codex（GPT-6）参与了数学探索、证明推导、文献检索、写作和审查。同一模型在不同会话中分别尝试反驳和重构论证。本文尚未经过独立同行评审或形式化验证，不主张首证权。
 
-## 编译论文
-
-在仓库根目录连续运行以下命令三次，以解析交叉引用。参考文献已内嵌在 `main.tex` 中。
-
-```sh
-pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
-```
-
-编译生成 `main.pdf`。仓库中的 PDF 以论文英文标题命名。
-
 ## 声明 L
 
 本人署名仅为满足发布平台的要求，不主张任何个人学术功劳或优先权。
@@ -61,3 +51,4 @@ pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
 问题的提出、证明的生成、理解与完善均可如实记录。本人尊重人与人之间自发的认可，但不认同制度性的学术功劳分配。
 
 本人支持数学知识的自由传播与共享，无意将本文投稿至学术期刊。
+
