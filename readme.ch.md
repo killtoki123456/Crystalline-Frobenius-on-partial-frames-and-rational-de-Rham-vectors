@@ -14,7 +14,7 @@
 
 设 $A/\mathbb{Q}$ 是维数为 $g>0$ 的极化阿贝尔簇。假设对某个素数 $\ell$，伽罗瓦群在 $A$ 的一阶 $\ell$ 进上同调上的作用像的 Zariski 闭包是整个辛相似群。取好约化素数 $p$，记该处的晶体 Frobenius 为 $F_p$，并假设它的特征值两两不同。
 
-固定嵌入 $\overline{\mathbb{Q}}\hookrightarrow\overline{\mathbb{Q}}_p$。在 $H^1_{\mathrm{dR}}(A/\mathbb{Q})\otimes_{\mathbb{Q}}\overline{\mathbb{Q}}$ 中，任选 $m$ 个线性无关的向量 $u_1,\ldots,u_m$，其中 $1\leq m\leq 2g$。这样一组有序向量称为一个标架。由定理 1.1，
+固定嵌入 $`\overline{\mathbb{Q}}\hookrightarrow\overline{\mathbb{Q}}_p`$。在 $`H^1_{\mathrm{dR}}(A/\mathbb{Q})\otimes_{\mathbb{Q}}\overline{\mathbb{Q}}`$ 中，任选 $m$ 个线性无关的向量 $u_1,\ldots,u_m$，其中 $1\leq m\leq 2g$。这样一组有序向量称为一个标架。由定理 1.1，
 
 ```math
 \mathrm{trdeg}_{\overline{\mathbb{Q}}}
