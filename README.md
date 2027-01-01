@@ -44,7 +44,7 @@ OpenAI Codex (GPT-6) assisted with mathematical exploration, proof development, 
 
 ## Statement L
 
-My name appears on this paper solely to meet the requirements of the publishing platform. I claim no personal academic credit or priority.
+My name appears here solely to identify me as the person putting this paper forward. I claim no personal academic credit or priority.
 
 The record may describe faithfully how the problem was posed and how the proof was generated, understood, and refined. I respect the recognition people freely give one another, but I do not endorse the institutional allocation of academic credit.
 
@@ -53,7 +53,7 @@ I support the free dissemination and sharing of mathematical knowledge. I have n
 <details>
 <summary>声明 L · 中文原文</summary>
 
-本人署名仅为满足发布平台的要求，不主张任何个人学术功劳或优先权。
+本人署名仅作为本文提出者的标识，不主张任何个人学术功劳或优先权。
 
 问题的提出、证明的生成、理解与完善均可如实记录。本人尊重人与人之间自发的认可，但不认同制度性的学术功劳分配。
 
