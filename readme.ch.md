@@ -40,7 +40,7 @@
 
 第 2 节的辛几何论证可以独立阅读。算术部分使用 OpenAI 的 [*The Arithmetic Tensor Curve*（2026 年 12 月 30 日版）](https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026)。关键的周期理论结果是第 XXIX 篇的定理 43.1 和引理 50.1。第 6 节关于 Artin 系统的结论还用到了第 XVII 篇的命题 2.5。
 
-对阿贝尔簇，[Baker 的定理 13.2(a)、(c)](https://hexagonmath.org/pdf/2612.08832v2#page=142) 已经说明，相关坐标满足的代数关系与投影后的轨道上成立的代数关系完全一致。本文进一步计算给定任意标架时该轨道投影的维数。引言也讨论了与已有工作的重合之处，包括 [Baker 扩充版引理 90.3](https://doi.org/10.5281/zenodo.25758356) 中的椭圆曲线情形。
+对阿贝尔簇，[Baker 的定理 13.2(a)、(c)](https://hexagonmath.org/pdf/2612.08832v2#page=141) 已经说明，相关坐标满足的代数关系与投影后的轨道上成立的代数关系完全一致。本文进一步计算给定任意标架时该轨道投影的维数。引言也讨论了与已有工作的重合之处，包括 [Baker 扩充版引理 90.3](https://doi.org/10.5281/zenodo.25758356) 中的椭圆曲线情形。
 
 OpenAI Codex（GPT-6）参与了数学探索、证明推导、文献检索、写作和审查。同一模型在不同会话中分别尝试反驳和重构论证。本文尚未经过独立同行评审或形式化验证，不主张首证权。
 
